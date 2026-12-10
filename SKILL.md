@@ -1,11 +1,11 @@
 ---
 name: media-prompt-craft
-description: 主流图片/视频模型的官方提示词写法总纲（仅官方来源提炼）：GPT Image、Nano Banana/Gemini 生图、Midjourney、Seedream、Veo、Runway Gen-4、可灵 Kling、Luma、Seedance。用在生成或编辑图片、生成视频之前写提示词时——先按目标引擎读对应分册，再按总纲组装提示词；也用于在 Gemini 客户端（Nano）、Flow（Veo）、即梦/火山（Seedream/Seedance）等通道写提示词时。
+description: 主流图片/视频模型的提示词写法总纲：九份官方分册（GPT Image、Nano Banana/Gemini 生图、Midjourney、Seedream、Veo、Runway Gen-4、可灵 Kling、Luma、Seedance）+ 一份创作者实战附册（真人 AI 短剧全流程，非官方）。用在生成或编辑图片、生成视频之前写提示词时——先按目标引擎读对应分册，再按总纲组装提示词；也用于在 Gemini 客户端（Nano）、Flow（Veo）、即梦/火山（Seedream/Seedance）等通道写提示词时。
 ---
 
 # Media Prompt Craft — 官方提示词总纲
 
-来源：2026-12-10 调研各厂商**官方**文档/官方指南提炼而成（每份分册开头都列了实际打开过的官方 URL；拿不到官方来源的部分在分册末尾如实标注，未用第三方教程填充）。官方口径会变：分册标注的版本日期之外若有疑问，重新查官方页面，不要凭旧经验。
+来源：主体为 2026-12-10 调研各厂商**官方**文档/官方指南提炼（每份分册开头都列了实际打开过的官方 URL；拿不到官方来源的部分在分册末尾如实标注，未用第三方教程填充）。官方口径会变：分册标注的版本日期之外若有疑问，重新查官方页面，不要凭旧经验。另有一份**创作者实战附册**（`references/creator-workflow-live-action.md`），提炼自一位抖音创作者的真人 AI 短剧全流程教程，是经验层而非官方口径，引用时必须与官方分册区分。
 
 ## 分册索引（写词前先读对应一份）
 
@@ -21,6 +21,9 @@ description: 主流图片/视频模型的官方提示词写法总纲（仅官方
 - `references/kling.md` — 可灵：文生/图生公式、单镜头单运镜、3.0 多镜头与元素绑定、原生音频写法。
 - `references/luma.md` — Luma Dream Machine：关键帧工作流、Extend、官方 12 种运镜。
 - `references/seedance.md` — Seedance / 即梦视频：进阶公式八要素、分镜时序、符号规范、官方避坑清单。
+
+实战附册（非官方）：
+- `references/creator-workflow-live-action.md` — 真人 AI 短剧全流程：剧本两路线、人物资产卡（脸身分离防变脸）、环境（色调即情绪、洗环境）、声音卡一生二、分镜 DP 视角与环境流动性、提示词两段式学习、站位一致性四法。
 
 ## 跨模型通用规则（多家官方口径一致，可直接执行）
 

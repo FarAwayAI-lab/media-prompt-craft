@@ -17,6 +17,7 @@
 | 视频 | 可灵 Kling（快手） | `references/kling.md` |
 | 视频 | Luma Dream Machine | `references/luma.md` |
 | 视频 | Seedance（字节跳动火山引擎 / 即梦） | `references/seedance.md` |
+| 实战（非官方） | 真人 AI 短剧全流程（抖音创作者教程提炼） | `references/creator-workflow-live-action.md` |
 
 ## 用法
 
